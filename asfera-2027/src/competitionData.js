@@ -40,7 +40,7 @@ import tenisMejaSdSmpSmaWanarejaPutraPutriRulebook from "./assets/rulebooks/teni
 import mtqSmaSagalaherangPutraRulebook from "./assets/rulebooks/mtq-sma-sagalaherang-putra.pdf";
 import mtqSmpSagalaherangPutraRulebook from "./assets/rulebooks/mtq-smp-sagalaherang-putra.pdf";
 import olimpiadeIpsSmpSagalaherangPutraRulebook from "./assets/rulebooks/olimpiade-ips-smp-sagalaherang-putra.pdf";
-import olimpiadeIpaSmaJalancagakPutriRulebook from "./assets/rulebooks/olimpiade-ipa-sma-jalancagak-putri.pdf";
+import olimpiadeIpaSmaPutraPutriRulebook from "./assets/rulebooks/olimpiade-ipa-sma-putra-putri.pdf";
 import olimpiadeMtkSmaJalancagakPutriRulebook from "./assets/rulebooks/olimpiade-mtk-sma-jalancagak-putri.pdf";
 import ldbiSmaJalancagakPutraRulebook from "./assets/rulebooks/ldbi-sma-jalancagak-putra.pdf";
 import panahanJalancagakPutraRulebook from "./assets/rulebooks/panahan-smp-sma-jalancagak-putra.pdf";
@@ -146,7 +146,7 @@ export const COMPETITIONS = {
       c(W, "Pencak Silat", pencakSilatWhatsApp, "https://drive.google.com/file/d/1KvDa_5H6gCxzDFO1GYP_D0JO93RryZlv/view?usp=sharing"),
       c(W, "CCIQ", "https://forms.gle/ALgn6NbF3cLQeS26A", "https://drive.google.com/file/d/1xXZTLIw0GhoKlu4V9NN8ugraddQ6cTmQ/view"),
       c(W, "MSQ", "https://forms.gle/8BpbYci7PUiCxU7G8", "https://drive.google.com/file/d/1TRQPyNhyxJ0rK3hGWI-c29m8CrvUjUhJ/view?usp=sharing"),
-      c(W, "Olimpiade IPA", "https://docs.google.com/forms/d/e/1FAIpQLSesqpkS43gkTxNLg8OKGMciEsdfJtiZ8UPXcyLAufVKSrcE4Q/closedform", "https://drive.google.com/file/d/1HOaAGr9AYICzhcwOsX2u40ek1aJ52pIu/view"),
+      c(W, "Olimpiade IPA", "https://docs.google.com/forms/d/e/1FAIpQLSesqpkS43gkTxNLg8OKGMciEsdfJtiZ8UPXcyLAufVKSrcE4Q/closedform", olimpiadeIpaSmaPutraPutriRulebook),
       c(W, "LKBBT", "https://forms.gle/AYArCKkY8TktJSPu6", lkbbtSmpSmaWanarejaPutraPutriRulebook),
     ],
     sma: [
@@ -167,7 +167,7 @@ export const COMPETITIONS = {
       c(J, "Essay", "https://docs.google.com/forms/d/e/1FAIpQLSeSyZXuK7nzSZ3aTq_QPI_djl8fRd2iTk5Lin5jZ1YwiYm25g/viewform?usp=dialog", "https://drive.google.com/file/d/1Pi_sFnJGv_nKlX3Sbv_pyv33r0mVnthK/view?usp=sharing"),
       c(W, "Sepak Bola", "https://forms.gle/2ibjySxctyxHWn2H8", "https://drive.google.com/file/d/1VRv6AggH1TKeBQJs8LQLlARAbXvZknMw/view?usp=sharing"),
       c(W, "Tenis Meja", "https://forms.gle/8mnZGAcZW3j1Y2Nt7", "https://drive.google.com/file/d/1ej6m3CfCbTUadjdk983fwZ27r8Kxnt3p/view?usp=sharing"),
-      c(W, "Olimpiade IPA", "https://docs.google.com/forms/d/e/1FAIpQLSek6sdqBPFZSluWAa6b3Em1jb-_96cfODIPCE9nO_LZ1_klRg/viewform?usp=dialog", "https://drive.google.com/file/d/1Z_POkIYQvob_5D5B42DNL9NqBlE1KSbr/view?usp=sharing"),
+      c(W, "Olimpiade IPA", "https://docs.google.com/forms/d/e/1FAIpQLSek6sdqBPFZSluWAa6b3Em1jb-_96cfODIPCE9nO_LZ1_klRg/viewform?usp=dialog", olimpiadeIpaSmaPutraPutriRulebook),
       c(W, "Pencak Silat", pencakSilatWhatsApp, "https://drive.google.com/file/d/1KvDa_5H6gCxzDFO1GYP_D0JO93RryZlv/view?usp=sharing"),
       c(W, "CCIQ", "https://forms.gle/yK25munkVNyvzShH9", "https://drive.google.com/file/d/1xXZTLIw0GhoKlu4V9NN8ugraddQ6cTmQ/view?usp=sharing"),
       c(W, "MSQ", "https://forms.gle/tZpvNPigWzH6wTr39", "https://drive.google.com/file/d/1TRQPyNhyxJ0rK3hGWI-c29m8CrvUjUhJ/view?usp=sharing"),
@@ -247,7 +247,7 @@ export const COMPETITIONS = {
       c(S, "Quranic Science", "https://forms.gle/rjNuYzwt4M3N72aJ7", "https://drive.google.com/file/d/18_snBwKWti-C7zLEvf_zBKfL8Cnn_OGT/view?usp=sharing"),
       c(J, "Solo Vokal", "https://docs.google.com/forms/d/e/1FAIpQLSeb6s0JKb7flznrTsIJEeEK77uERi30qyRUNiWL42VPcbzjSg/viewform?usp=dialog", "https://drive.google.com/file/d/1IfYTC0tr9J0ePacWC1qAwxzDaFqHAgnx/view?usp=drive_link"),
       c(J, "Olimpiade IPS", "https://docs.google.com/forms/d/e/1FAIpQLSc6i7rwHJheS2ogyiss7lVRxnbDR4bALrgnd9b5_ZidpF8qJQ/viewform?usp=dialog", "https://drive.google.com/file/d/1m7jNUip1L5dpJssx6odaLnEZIT-m8WWi/view?usp=drive_link"),
-      c(J, "Olimpiade IPA", "https://forms.gle/YuSxKLHe64nhsdev7", "https://drive.google.com/file/d/1Z_POkIYQvob_5D5B42DNL9NqBlE1KSbr/view?usp=sharing"),
+      c(J, "Olimpiade IPA", "https://forms.gle/YuSxKLHe64nhsdev7", olimpiadeIpaSmaPutraPutriRulebook),
       c(J, "Olimpiade MTK", "https://docs.google.com/forms/d/e/1FAIpQLSfiCqerXP_2BgqYQm0RCGgmIOw5-n1S7iXBNXqmEuREY-rxtA/viewform?usp=dialog", "https://drive.google.com/file/d/1Zg_bF5VoYDolvWoVFJ1-6v3HdXDrF670/view?usp=drive_link"),
       c(J, "Essay", "https://docs.google.com/forms/d/e/1FAIpQLSeSyZXuK7nzSZ3aTq_QPI_djl8fRd2iTk5Lin5jZ1YwiYm25g/viewform?usp=dialog", "https://drive.google.com/file/d/1Pi_sFnJGv_nKlX3Sbv_pyv33r0mVnthK/view?usp=drive_link"),
       c(J, "Basket", "https://docs.google.com/forms/d/e/1FAIpQLScABSzE5TmEi-gjbe1NqXfF26NcKMZKHgA-MdPsCNCFkHx_ww/viewform?usp=dialog", "https://drive.google.com/file/d/1N9uhRyxiduPCKNgyUDJrnOdlyNex1fvs/view?usp=drive_link"),
