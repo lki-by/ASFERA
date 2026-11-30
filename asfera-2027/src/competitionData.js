@@ -81,7 +81,7 @@ const J = "Jalancagak";
 const J2 = "Jalancagak 2";
 const W = "Wanareja";
 const S = "Sagalaherang";
-const pencakSilatWhatsApp = "https://wa.me/6289513452970";
+const pencakSilatWhatsApp = "https://wa.me/6285287914308";
 const c = (campus, name, registration = "", rulebook = "") => ({ campus, name, registration, rulebook });
 
 export const COMPETITIONS = {
@@ -215,6 +215,7 @@ export const COMPETITIONS = {
       c(J, "Film Pendek", "https://docs.google.com/forms/d/e/1FAIpQLSeFEfgODtyiZNdvwPRKug512cyJJcT04t4RGo2pd4JM-_MeEg/viewform?usp=preview", filmPendekSdPutraPutriRulebook),
       c(J2, "IBB (Paskibra)"), 
       c(J2, "Pramuka Jelajah"),
+      c(W, "Pencak Silat", pencakSilatWhatsApp, "https://drive.google.com/file/d/1KvDa_5H6gCxzDFO1GYP_D0JO93RryZlv/view?usp=sharing"),
     ],
     smp: [
       c(S, "Badminton Tunggal", "https://forms.gle/DRdWem5nri9Mz1ju7", "https://drive.google.com/file/d/1xc8KxSL5nj6QiktaOpIHvjYOtAEylg_e/view?usp=drive_link"),
@@ -233,7 +234,6 @@ export const COMPETITIONS = {
       c(W, "Speech", "https://forms.gle/ycncrMZqzwDoNV7VA", speechSmpSmaWanarejaPutriRulebook), 
       c(W, "Pencak Silat", pencakSilatWhatsApp, "https://drive.google.com/file/d/1KvDa_5H6gCxzDFO1GYP_D0JO93RryZlv/view?usp=sharing"),
       c(W, "News Anchor", "https://forms.gle/QBqyDnzxJ3MU8m1t7", pembawaBeritaSmpSmaWanarejaPutriRulebook),
-      c(W, "Poster Digital", "https://forms.gle/9Q44WxBanfweGF4Z8", "https://drive.google.com/file/d/1j11EgY3OhsKJe2rCv7QjX3zo4rzImZHt/view?usp=drive_link"),
       c(W, "LKBBT", "https://forms.gle/AYArCKkY8TktJSPu6", lkbbtSmpSmaWanarejaPutraPutriRulebook),
       c(W, "CCIQ", "https://forms.gle/ALgn6NbF3cLQeS26A", "https://drive.google.com/file/d/1xXZTLIw0GhoKlu4V9NN8ugraddQ6cTmQ/view?usp=sharing"),
       c(W, "MSQ", "https://forms.gle/8BpbYci7PUiCxU7G8", "https://drive.google.com/file/d/1TRQPyNhyxJ0rK3hGWI-c29m8CrvUjUhJ/view?usp=sharing"),
