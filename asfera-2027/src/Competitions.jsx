@@ -51,6 +51,10 @@ export default function Competitions() {
           >
             <img src={cat.cover} alt={`Cover Competition ${cat.label}`} />
             {/* kiri = Putra, kanan = Putri */}
+            <span className="registration-cue">
+              <span>Registration Here</span>
+              <span className="registration-cue-arrow" aria-hidden="true">↓</span>
+            </span>
             <span className="see-more">
               See More
             </span>

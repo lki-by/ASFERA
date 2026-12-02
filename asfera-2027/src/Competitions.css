@@ -119,6 +119,31 @@
   filter: drop-shadow(0 12px 8px rgba(68, 23, 5, 0.36)) drop-shadow(0 0 12px rgba(246, 216, 164, 0.35));
 }
 
+.registration-cue {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  color: #6b2a12;
+  font-family: var(--font-sans, "Jost", system-ui, sans-serif);
+  font-size: clamp(0.65rem, 1.1vw, 0.82rem);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.registration-cue-arrow {
+  color: #8b451b;
+  font-size: 1.2rem;
+  line-height: 0.8;
+  animation: registration-cue-bounce 1.8s ease-in-out infinite;
+}
+
+@keyframes registration-cue-bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(4px); }
+}
+
 .see-more {
   display: inline-block;
   padding: 8px clamp(18px, 3vw, 28px);
@@ -150,7 +175,8 @@
 @media (prefers-reduced-motion: reduce) {
   .competition-video-frame,
   .competitions-section .events-title,
-  .competitions-section .competition-card img {
+  .competitions-section .competition-card img,
+  .registration-cue-arrow {
     animation: none;
   }
 }

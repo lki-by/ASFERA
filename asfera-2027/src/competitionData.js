@@ -1,9 +1,7 @@
 // Data halaman Competition (diambil dari screenshot). Edit di sini kalau ada yang salah/berubah.
 // registration / rulebook = link (kosong = tombol belum aktif)
 
-import basketSmaJalancagakPutraRulebook from "./assets/rulebooks/basket-sma-jalancagak-putra.pdf";
 import basketSmaJalancagakPutriRulebook from "./assets/rulebooks/basket-sma-jalancagak-putri.pdf";
-import basketSmpJalancagakPutraRulebook from "./assets/rulebooks/basket-smp-jalancagak-putra.pdf";
 import basketSmpJalancagakPutriRulebook from "./assets/rulebooks/basket-smp-jalancagak-putri.pdf";
 import adzanSdPutraRulebook from "./assets/rulebooks/adzan-sd-putra.pdf";
 import daiSdSagalaherangPutraRulebook from "./assets/rulebooks/dai-sd-sagalaherang-putra.pdf";
@@ -82,6 +80,8 @@ const J2 = "Jalancagak 2";
 const W = "Wanareja";
 const S = "Sagalaherang";
 const pencakSilatWhatsApp = "https://wa.me/6285287914308";
+const sdIbbPramukaWhatsApp = "https://wa.me/6283862818334";
+const sdArtsWhatsApp = "https://wa.me/6289503828298";
 const c = (campus, name, registration = "", rulebook = "") => ({ campus, name, registration, rulebook });
 
 export const COMPETITIONS = {
@@ -117,18 +117,18 @@ export const COMPETITIONS = {
       c(J, "Menggambar", "https://forms.gle/mvPtA9vZ5mru6DSU7", menggambarSdJalancagakPutriRulebook),
       c(J, "Spelling Bee", "https://forms.gle/FDw65qJNz6RUnnja6", spellingBeeSdJalancagakPutriRulebook),
       c(J, "Puisi", "https://docs.google.com/forms/d/e/1FAIpQLSeydb3-hnN2b_I1l-RenYfvIOkfiyCTjowSUqrDvDG_4bI93g/viewform?usp=preview", puisiSdJalancagakPutriRulebook),
-      c(J2, "Senam Kreasi"), 
-      c(J2, "Pantomim"), 
-      c(J2, "Berkisah Islami"),
-      c(J2, "Kawih/Solo Vocal Sunda"),
+      c(J2, "Senam Kreasi", sdArtsWhatsApp),
+      c(J2, "Pantomim", sdArtsWhatsApp),
+      c(J2, "Berkisah Islami", sdArtsWhatsApp),
+      c(J2, "Kawih/Solo Vocal Sunda", sdArtsWhatsApp),
       c(W, "Story telling","https://docs.google.com/forms/d/e/1FAIpQLSdJ22yGVYPQa1XSPdZ6DIO92r1vb8SayCeIoKE8SgfOjj0Izw/closedform","https://drive.google.com/file/d/10O7wxkjgocln_ry1ZMESMZyqndDYHfJY/view"), 
       c(W, "Solo Vokal","https://docs.google.com/forms/d/e/1FAIpQLSeW8vz7kI1HlW7Q1qP77VTh799dMD4qRavK8opfnUqfQhl1Qg/closedform","https://drive.google.com/file/d/1bCoLAizF8brRYJ4ncNTqsHtlRUuFUMgH/view"),
       c(W, "Fashion Show", "https://docs.google.com/forms/d/e/1FAIpQLSeu3xwgtS-SFjX_NORgS7K-JSxOLMbqv2yG6JSmUa6rFEMAVQ/closedform", "https://drive.google.com/file/d/1LwYB87UiBxFpG8NT1LmwYyw6FydPJw4F/view"),
       c(W, "Senam Semaphore", "https://docs.google.com/forms/d/e/1FAIpQLScuFrATS6yX_W7n9BVddQM6GcyYErhot3I66dJLI9m87wpwhw/closedform","https://drive.google.com/file/d/1M1le25UYzuP2C3JQReptFa90epobndlT/view"),
       c(J, "Poster Digital", "https://docs.google.com/forms/d/e/1FAIpQLSe5IQep25StgsbA5gzS5WS-jWX_swuLq9WhFDY5ZnRDzQq5Rw/viewform?usp=preview", "https://drive.google.com/file/d/1Y_tpr3EK35vWw5PSVrcBXbZrNr_qmy3o/view?usp=sharing"),
       c(J, "Film Pendek", "https://docs.google.com/forms/d/e/1FAIpQLSeFEfgODtyiZNdvwPRKug512cyJJcT04t4RGo2pd4JM-_MeEg/viewform?usp=preview", filmPendekSdPutraPutriRulebook),
-      c(J2, "Pramuka Jelajah"), 
-      c(J2, "IBB (Paskibra)"),
+      c(J2, "Pramuka Jelajah", sdIbbPramukaWhatsApp),
+      c(J2, "IBB (Paskibra)", sdIbbPramukaWhatsApp),
       c(W, "Pencak Silat", pencakSilatWhatsApp, pencakSilatWhatsApp),
     ],
     smp: [
@@ -138,7 +138,7 @@ export const COMPETITIONS = {
       c(S, "Olimpiade IPS", "https://docs.google.com/forms/d/e/1FAIpQLScaDWLKWEnIhn2iMtAxoz7M5puxKqCwq2MdeNc5V8-ttjTtpw/viewform?usp=dialog", olimpiadeIpsSmpSagalaherangPutraRulebook),
       c(J, "Panahan", "https://docs.google.com/forms/d/e/1FAIpQLSdhneudck5dEg4A86CemYPPJrFfMfNw1j2pWqVx1EJ92w_53g/viewform?usp=publish-editor", panahanJalancagakPutraRulebook),
       c(J, "LOBB", "https://forms.gle/CeQkj2rca9rEMGWM8", lobbSmaJalancagakPutraRulebook),
-      c(J, "Basket", "https://docs.google.com/forms/d/e/1FAIpQLScuQ4Sv01YqAabP2UKLA0T2Fylc4PdbtWcyXvgSr98RpLZ8JQ/viewform?usp=publish-editor", basketSmpJalancagakPutraRulebook), 
+      c(J, "Basket", "https://docs.google.com/forms/d/e/1FAIpQLScuQ4Sv01YqAabP2UKLA0T2Fylc4PdbtWcyXvgSr98RpLZ8JQ/viewform?usp=publish-editor", "https://drive.google.com/file/d/15c3sm2RJdzVY0IW1-7v921TMce7zy6cq/view?usp=drive_link"),
       c(J, "Futsal", "https://docs.google.com/forms/d/e/1FAIpQLSc1Z--yG36yHOGHeKIuAE6QEJaiflG4I8GLz4VaPqOgzxpfMA/viewform?usp=publish-editor", futsalSmpJalancagakPutraRulebook),
       c(J, "Olimpiade MTK", "https://docs.google.com/forms/d/e/1FAIpQLSdTZGT_4n0FUgRRoNJMGy5GhBmXx7XaN--gzd-DOlxGP_ZwPQ/viewform?usp=publish-editor", "https://drive.google.com/file/d/1r_uTmLL6jLa9YGF-E7LfXWjT-kjG3MCW/view?usp=sharing"),
       c(W, "Sepak Bola", "https://forms.gle/6Eq6NjU6HmWCXruw5", "https://drive.google.com/file/d/1VRv6AggH1TKeBQJs8LQLlARAbXvZknMw/view"), 
@@ -161,7 +161,7 @@ export const COMPETITIONS = {
       c(J, "Board Art", "https://docs.google.com/forms/d/e/1FAIpQLSeQhRaIKl_qFLd7H_Y9fXtob9WN3KjnPkWqBfEJckgxp3bhbQ/viewform?usp=dialog", boardArtSmaJalancagakPutraRulebook),
       c(J, "Olimpiade MTK", "https://docs.google.com/forms/d/e/1FAIpQLSfiCqerXP_2BgqYQm0RCGgmIOw5-n1S7iXBNXqmEuREY-rxtA/viewform?usp=dialog", "https://drive.google.com/file/d/1Zg_bF5VoYDolvWoVFJ1-6v3HdXDrF670/view?usp=drive_link"),
       c(J, "LOBB", "https://docs.google.com/forms/d/e/1FAIpQLSfM8dgKjDixzZ4Cb8oiFeJAEsBAsPUcBoRpdYzYtNjfyDVUHA/viewform?usp=dialog", lobbSmaJalancagakPutraRulebook),
-      c(J, "Basket", "https://docs.google.com/forms/d/e/1FAIpQLScdO8hvO2-QjXGYWVJ1EsMx9OYLSYOoRlQITEdE-oX8J1P5uw/viewform", basketSmaJalancagakPutraRulebook),
+      c(J, "Basket", "https://docs.google.com/forms/d/e/1FAIpQLScdO8hvO2-QjXGYWVJ1EsMx9OYLSYOoRlQITEdE-oX8J1P5uw/viewform", "https://drive.google.com/file/d/1Y-UZBLNypNQ3yNy2KH2RKDIYtGqpsqjT/view?usp=drive_link"),
       c(J, "Futsal", "https://docs.google.com/forms/d/e/1FAIpQLSfbVXIxd028xciyOGkOZsKESj3HZ-BCId_8V96pdpZZ_h6K7g/viewform?usp=dialog", futsalSmaJalancagakPutraRulebook),
       c(J, "Olimpiade IPS", "https://docs.google.com/forms/d/e/1FAIpQLSc6i7rwHJheS2ogyiss7lVRxnbDR4bALrgnd9b5_ZidpF8qJQ/viewform?usp=dialog", "https://drive.google.com/file/d/1m7jNUip1L5dpJssx6odaLnEZIT-m8WWi/view?usp=drive_link"),
       c(J, "Essay", "https://docs.google.com/forms/d/e/1FAIpQLSeSyZXuK7nzSZ3aTq_QPI_djl8fRd2iTk5Lin5jZ1YwiYm25g/viewform?usp=dialog", "https://drive.google.com/file/d/1Pi_sFnJGv_nKlX3Sbv_pyv33r0mVnthK/view?usp=sharing"),
@@ -203,18 +203,18 @@ export const COMPETITIONS = {
       c(J, "Sains Planner", "https://forms.gle/ygWuKdvw3YCirPwE6", sainsPlannerSdJalancagakPutriRulebook),
       c(J, "Spelling Bee", "https://forms.gle/FDw65qJNz6RUnnja6", spellingBeeSdJalancagakPutriRulebook),
       c(J, "Puisi", "https://docs.google.com/forms/d/e/1FAIpQLSeydb3-hnN2b_I1l-RenYfvIOkfiyCTjowSUqrDvDG_4bI93g/viewform?usp=preview", puisiSdJalancagakPutriRulebook),
-      c(J2, "Senam Kreasi"), 
-      c(J2, "Pantomim"),
-      c(J2, "Berkisah Islami"),
-      c(J2, "Kawih/Solo Vocal Sunda"),
+      c(J2, "Senam Kreasi", sdArtsWhatsApp),
+      c(J2, "Pantomim", sdArtsWhatsApp),
+      c(J2, "Berkisah Islami", sdArtsWhatsApp),
+      c(J2, "Kawih/Solo Vocal Sunda", sdArtsWhatsApp),
       c(W, "Story telling","https://docs.google.com/forms/d/e/1FAIpQLSdJ22yGVYPQa1XSPdZ6DIO92r1vb8SayCeIoKE8SgfOjj0Izw/closedform","https://drive.google.com/file/d/10O7wxkjgocln_ry1ZMESMZyqndDYHfJY/view"), 
       c(W, "Solo Vokal","https://docs.google.com/forms/d/e/1FAIpQLSeW8vz7kI1HlW7Q1qP77VTh799dMD4qRavK8opfnUqfQhl1Qg/closedform","https://drive.google.com/file/d/1bCoLAizF8brRYJ4ncNTqsHtlRUuFUMgH/view"),
       c(W, "Senam Semaphore","https://docs.google.com/forms/d/e/1FAIpQLScuFrATS6yX_W7n9BVddQM6GcyYErhot3I66dJLI9m87wpwhw/closedform","https://drive.google.com/file/d/1M1le25UYzuP2C3JQReptFa90epobndlT/view"),
       c(W, "Fashion Show","https://docs.google.com/forms/d/e/1FAIpQLSeu3xwgtS-SFjX_NORgS7K-JSxOLMbqv2yG6JSmUa6rFEMAVQ/closedform","https://drive.google.com/file/d/1LwYB87UiBxFpG8NT1LmwYyw6FydPJw4F/view"),
       c(J, "Poster Digital", "https://docs.google.com/forms/d/e/1FAIpQLSe5IQep25StgsbA5gzS5WS-jWX_swuLq9WhFDY5ZnRDzQq5Rw/viewform?usp=preview", "https://drive.google.com/file/d/1Y_tpr3EK35vWw5PSVrcBXbZrNr_qmy3o/view?usp=sharing"), 
       c(J, "Film Pendek", "https://docs.google.com/forms/d/e/1FAIpQLSeFEfgODtyiZNdvwPRKug512cyJJcT04t4RGo2pd4JM-_MeEg/viewform?usp=preview", filmPendekSdPutraPutriRulebook),
-      c(J2, "IBB (Paskibra)"), 
-      c(J2, "Pramuka Jelajah"),
+      c(J2, "IBB (Paskibra)", sdIbbPramukaWhatsApp),
+      c(J2, "Pramuka Jelajah", sdIbbPramukaWhatsApp),
       c(W, "Pencak Silat", pencakSilatWhatsApp, pencakSilatWhatsApp),
     ],
     smp: [
@@ -228,7 +228,7 @@ export const COMPETITIONS = {
       c(S, "Olimpiade IPS", "https://docs.google.com/forms/d/e/1FAIpQLScaDWLKWEnIhn2iMtAxoz7M5puxKqCwq2MdeNc5V8-ttjTtpw/viewform?usp=dialog", olimpiadeIpsSmpSagalaherangPutraRulebook),
       c(W, "Olimpiade IPA", "https://forms.gle/X3YABoaWUb1DPpGAA", "https://drive.google.com/file/d/1HOaAGr9AYICzhcwOsX2u40ek1aJ52pIu/view?usp=sharing"),
       c(J, "Olimpiade MTK", "https://docs.google.com/forms/d/e/1FAIpQLSdTZGT_4n0FUgRRoNJMGy5GhBmXx7XaN--gzd-DOlxGP_ZwPQ/viewform?usp=publish-editor", "https://drive.google.com/file/d/1r_uTmLL6jLa9YGF-E7LfXWjT-kjG3MCW/view?usp=sharing"),
-      c(J, "Basket", "https://docs.google.com/forms/d/e/1FAIpQLSeS7VVnzTYt_DItBBg2FFmU-q-ZD5x9n0BYjs_zgqKKRIZiPQ/viewform?usp=dialog", "https://drive.google.com/file/d/1A0JQNFBRmS0I9yu1v_KGUL34WX5CaAm5/view?usp=drive_link"),
+      c(J, "Basket", "https://docs.google.com/forms/d/e/1FAIpQLSeS7VVnzTYt_DItBBg2FFmU-q-ZD5x9n0BYjs_zgqKKRIZiPQ/viewform?usp=dialog", "https://drive.google.com/file/d/1oXYiHZDjqsuczlzP0LKY-VtgFjJdoSBr/view?usp=sharing"),
       c(J, "LOBB", "https://forms.gle/CeQkj2rca9rEMGWM8", lobbSmaJalancagakPutraRulebook),
       c(J, "Ratoeh Jaroe", "https://docs.google.com/forms/d/e/1FAIpQLSfn1MWNmxmzufuOblSBh4q3Z-hySoWpYBvo7nXYfQpTwZQRfw/viewform?usp=dialog", "https://drive.google.com/file/d/15lbg07elkkYdaOT1RMOks8QGQvkUqkmo/view?usp=drive_link"),
       c(W, "Speech", "https://forms.gle/ycncrMZqzwDoNV7VA", speechSmpSmaWanarejaPutriRulebook), 
