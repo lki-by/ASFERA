@@ -141,7 +141,7 @@ export const COMPETITIONS = {
       c(W, "Tenis Meja", "https://forms.gle/ASiZTsMeF2J3ENBq7", "https://drive.google.com/file/d/166i06FYfxnAgY3QYY7trU-76GiB2rcLE/view?usp=drive_link"),
       c(W, "Pencak Silat", pencakSilatWhatsApp, pencakSilatWhatsApp),
       c(W, "CCIQ", "https://forms.gle/ALgn6NbF3cLQeS26A", "https://drive.google.com/file/d/1Zzzfe4k0bumOAgKGonIwDx38LtAwX8ZH/view?usp=drive_link"),
-      c(W, "MSQ", "https://forms.gle/8BpbYci7PUiCxU7G8", "https://drive.google.com/file/d/1TRQPyNhyxJ0rK3hGWI-c29m8CrvUjUhJ/view"),
+      c(W, "MSQ", "https://forms.gle/8BpbYci7PUiCxU7G8", "https://drive.google.com/file/d/1Xz5elMLCtKRRxYyTRH29D4LMh1kpJoMA/view?usp=drive_link"),
       c(W, "Olimpiade IPA", "https://docs.google.com/forms/d/e/1FAIpQLSesqpkS43gkTxNLg8OKGMciEsdfJtiZ8UPXcyLAufVKSrcE4Q/closedform", "https://drive.google.com/file/d/1u6VZTBsovmkeM2HIBVZVCYyfVl7uTzJ6/view?usp=drive_link"),
       c(W, "LKBBT", "https://forms.gle/AYArCKkY8TktJSPu6", lkbbtSmpSmaWanarejaPutraPutriRulebook),
     ],
