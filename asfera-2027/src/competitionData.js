@@ -129,7 +129,7 @@ export const COMPETITIONS = {
     ],
     smp: [
       c(S, "MHQ", "https://docs.google.com/forms/d/e/1FAIpQLScmxMxVPl2r8wXfWGMY8aMGyGAxjkz3Rb5MKiu8zY6tJGgLkw/viewform?usp=dialog", mhqSmpSmaSagalaherangPutraRulebook),
-      c(S, "MTQ", "https://docs.google.com/forms/d/e/1FAIpQLSdCXcCb42V11fqplwr0zxZkUe3a_QIDyyJTVxHvXyaR_9SfQw/viewform?usp=dialog", "https://drive.google.com/file/d/1TRQPyNhyxJ0rK3hGWI-c29m8CrvUjUhJ/view"),
+      c(S, "MTQ", "https://docs.google.com/forms/d/e/1FAIpQLSdCXcCb42V11fqplwr0zxZkUe3a_QIDyyJTVxHvXyaR_9SfQw/viewform?usp=dialog","https://drive.google.com/file/d/1OKwPV5WL7bpoHcJzbgNCMu9MzTEhZQcI/view?usp=drive_link"),
       c(S, "English Speech", "https://docs.google.com/forms/d/e/1FAIpQLSc3imbswY3ZDIBO6sG2XIf91jWenvXmA3cutvyikEq-SarmQw/viewform?usp=dialog", speechSmpSmaSagalaherangPutraRulebook),
       c(S, "Olimpiade IPS", "https://docs.google.com/forms/d/e/1FAIpQLScaDWLKWEnIhn2iMtAxoz7M5puxKqCwq2MdeNc5V8-ttjTtpw/viewform?usp=dialog", olimpiadeIpsSmpSagalaherangPutraRulebook),
       c(J, "Panahan", "https://docs.google.com/forms/d/e/1FAIpQLSdhneudck5dEg4A86CemYPPJrFfMfNw1j2pWqVx1EJ92w_53g/viewform?usp=publish-editor", panahanJalancagakPutraRulebook),
@@ -141,7 +141,7 @@ export const COMPETITIONS = {
       c(W, "Tenis Meja", "https://forms.gle/ASiZTsMeF2J3ENBq7", "https://drive.google.com/file/d/166i06FYfxnAgY3QYY7trU-76GiB2rcLE/view?usp=drive_link"),
       c(W, "Pencak Silat", pencakSilatWhatsApp, pencakSilatWhatsApp),
       c(W, "CCIQ", "https://forms.gle/ALgn6NbF3cLQeS26A", "https://drive.google.com/file/d/1Zzzfe4k0bumOAgKGonIwDx38LtAwX8ZH/view?usp=drive_link"),
-      c(W, "MSQ", "https://forms.gle/8BpbYci7PUiCxU7G8", "https://drive.google.com/file/d/1Xz5elMLCtKRRxYyTRH29D4LMh1kpJoMA/view?usp=drive_link"),
+      c(W, "MSQ", "https://forms.gle/8BpbYci7PUiCxU7G8", "https://drive.google.com/file/d/1TRQPyNhyxJ0rK3hGWI-c29m8CrvUjUhJ/view"),
       c(W, "Olimpiade IPA", "https://docs.google.com/forms/d/e/1FAIpQLSesqpkS43gkTxNLg8OKGMciEsdfJtiZ8UPXcyLAufVKSrcE4Q/closedform", "https://drive.google.com/file/d/1u6VZTBsovmkeM2HIBVZVCYyfVl7uTzJ6/view?usp=drive_link"),
       c(W, "LKBBT", "https://forms.gle/AYArCKkY8TktJSPu6", lkbbtSmpSmaWanarejaPutraPutriRulebook),
     ],
