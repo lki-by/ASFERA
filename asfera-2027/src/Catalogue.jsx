@@ -122,8 +122,8 @@ const PRODUCTS = {
     { name: "Kipas Asfera", price: "Rp 15.000", images: [{ src: fan, alt: "Kipas bergambar lambang dan logo Asfera" }] },
   ],
   Pin: [
-    { name: "blue", price: "Rp 10.000", images: [{ src: pin1, alt: "Pin karakter Asfera dengan tulisan The Golden Oath" }] },
-    { name: "The Golden Oath ", price: "Rp 10.000", images: [{ src: pin2, alt: "Pin ilustrasi kapal di tengah ombak" }] },
+    { name: "The Golden Oath", price: "Rp 10.000", images: [{ src: pin1, alt: "Pin karakter Asfera dengan tulisan The Golden Oath" }] },
+    { name: "blue", price: "Rp 10.000", images: [{ src: pin2, alt: "Pin ilustrasi kapal di tengah ombak" }] },
     { name: "Asfera calling", price: "Rp 10.000", images: [{ src: pin7, alt: "Pin ilustrasi panggilan Asfera" }] },
     { name: "Asfera Is The Best", price: "Rp 10.000", images: [{ src: pin9, alt: "Pin kucing abu-abu dengan tulisan Asfera is the best" }] },
     { name: "Asfera Fav", price: "Rp 10.000", images: [{ src: pin10, alt: "Pin bertuliskan I'm your favorite ASFERA participant" }] },
@@ -158,8 +158,8 @@ const PRODUCTS = {
     { name: "Longsleeve Brown", price: "Rp 140.000", images: [{ src: tshirt5, alt: "T-shirt cokelat Asfera Fatum Odyssey, tampak depan dan belakang" }] },
     { name: "Blue Graphic", price: "Rp 120.000", images: [{ src: tshirt6, alt: "T-shirt biru navy dengan desain ilustrasi, tampak depan dan belakang" }] },
     { name: "Vintage Cream Boxy", price: "Rp 135.000", images: [{ src: tshirt7, alt: "T-shirt Pratigna berwarna krem, tampak depan dan belakang" }] },
-    { name: "Vintage Ringer Tee ", price: "Rp 120.000", images: [{ src: tshirt8, alt: "T-shirt hitam dengan desain Asfera dan Path Unites Peace, tampak depan dan belakang" }] },
-    { name: "Graphic Streetwear Regular", price: "Rp 130.000", images: [{ src: tshirt9, alt: "T-shirt krem bertema Passion 2027, tampak depan dan belakang" }] },
+    { name: "Graphic Streetwear Regular", price: "Rp 120.000", images: [{ src: tshirt8, alt: "T-shirt hitam dengan desain Asfera dan Path Unites Peace, tampak depan dan belakang" }] },
+    { name: "Vintage Ringer Tee", price: "Rp 130.000", images: [{ src: tshirt9, alt: "T-shirt krem bertema Passion 2027, tampak depan dan belakang" }] },
   ],
   Webbing: [
     { name: "Maroon Webbing", price: "Rp 30.000", images: [{ src: webbing, alt: "Webbing Asfera berwarna marun dengan dua sisi desain" }] },
