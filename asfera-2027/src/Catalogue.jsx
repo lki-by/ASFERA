@@ -516,7 +516,7 @@ function OrderModal({ items, onClose }) {
       `Alamat: ${formData.get("address")}`,
       `Kode Pos: ${formData.get("postalCode")}`,
     ].join("\n");
-    const whatsappUrl = `https://wa.me/6281993726420?text=${encodeURIComponent(message)}`;
+    const whatsappUrl = `https://wa.me/+628999991333?text=${encodeURIComponent(message)}`;
 
     window.open(whatsappUrl, "_blank", "noopener,noreferrer");
   };
