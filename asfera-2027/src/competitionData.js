@@ -134,7 +134,7 @@ export const COMPETITIONS = {
       c(S, "Olimpiade IPS", "https://docs.google.com/forms/d/e/1FAIpQLScaDWLKWEnIhn2iMtAxoz7M5puxKqCwq2MdeNc5V8-ttjTtpw/viewform?usp=dialog", olimpiadeIpsSmpSagalaherangPutraRulebook),
       c(J, "Panahan", "https://docs.google.com/forms/d/e/1FAIpQLSdhneudck5dEg4A86CemYPPJrFfMfNw1j2pWqVx1EJ92w_53g/viewform?usp=publish-editor", panahanJalancagakPutraRulebook),
       c(J, "LOBB", "https://forms.gle/CeQkj2rca9rEMGWM8", lobbSmaJalancagakPutraRulebook),
-      c(J, "Basket", "https://docs.google.com/forms/d/e/1FAIpQLScuQ4Sv01YqAabP2UKLA0T2Fylc4PdbtWcyXvgSr98RpLZ8JQ/viewform?usp=publish-editor", "https://drive.google.com/drive/folders/1lwcFdATY_5YFNo-NB1vgVlydfkEipir4"),
+      c(J, "Basket", "https://docs.google.com/forms/d/e/1FAIpQLScuQ4Sv01YqAabP2UKLA0T2Fylc4PdbtWcyXvgSr98RpLZ8JQ/viewform?usp=publish-editor", "https://drive.google.com/file/d/15c3sm2RJdzVY0IW1-7v921TMce7zy6cq/view?usp=drive_link"),
       c(J, "Futsal", "https://docs.google.com/forms/d/e/1FAIpQLSc1Z--yG36yHOGHeKIuAE6QEJaiflG4I8GLz4VaPqOgzxpfMA/viewform?usp=publish-editor", futsalSmpJalancagakPutraRulebook),
       c(J, "Olimpiade MTK", "https://docs.google.com/forms/d/e/1FAIpQLSdTZGT_4n0FUgRRoNJMGy5GhBmXx7XaN--gzd-DOlxGP_ZwPQ/viewform?usp=publish-editor", "https://drive.google.com/file/d/1r_uTmLL6jLa9YGF-E7LfXWjT-kjG3MCW/view?usp=sharing"),
       c(W, "Sepak Bola", "https://forms.gle/6Eq6NjU6HmWCXruw5", "https://drive.google.com/file/d/1u6VZTBsovmkeM2HIBVZVCYyfVl7uTzJ6/view?usp=drive_link"),

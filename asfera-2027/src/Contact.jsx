@@ -5,13 +5,25 @@ import ComingSoon from "./ComingSoon.jsx";
 import denahJalancagakPutra from "./assets/images/denah-jalancagak-putra.png";
 import denahJalancagak2Putra from "./assets/images/denah-jalancagak-2-putra.png";
 import denahSagalaherangPutra from "./assets/images/denah-sagalaherang-putra.png";
+import denahWanarejaPutra from "./assets/images/denah-wanareja-putra.jpg";
+import denahJalancagakPutri from "./assets/images/denah-jalancagak-putri.jpg";
+import denahWanarejaPutri from "./assets/images/denah-wanareja-putri.jpg";
+import denahSagalaherangPutri from "./assets/images/denah-sagalaherang-putri.jpg";
+import denahJalancagak2Putri from "./assets/images/denah-jalancagak-2-putri.jpg";
 import "./Contact.css";
 
 const CAMPUSES = ["Jalancagak", "Wanareja", "Sagalaherang", "Jalancagak 2"];
 const PUTRA_MAPS = {
   Jalancagak: { src: denahJalancagakPutra, alt: "Denah Jalancagak Putra" },
+  Wanareja: { src: denahWanarejaPutra, alt: "Denah Wanareja Putra" },
   Sagalaherang: { src: denahSagalaherangPutra, alt: "Denah Sagalaherang Putra" },
   "Jalancagak 2": { src: denahJalancagak2Putra, alt: "Denah Jalancagak 2 Putra" },
+};
+const PUTRI_MAPS = {
+  Jalancagak: { src: denahJalancagakPutri, alt: "Denah Jalancagak Putri" },
+  Wanareja: { src: denahWanarejaPutri, alt: "Denah Wanareja Putri" },
+  Sagalaherang: { src: denahSagalaherangPutri, alt: "Denah Sagalaherang Putri" },
+  "Jalancagak 2": { src: denahJalancagak2Putri, alt: "Denah Jalancagak 2 Putri" },
 };
 
 const ADMINS = [
@@ -125,6 +137,7 @@ export default function Contact() {
     setTab(next);
     tabRefs.current[next]?.focus();
   };
+  const maps = tab === "putra" ? PUTRA_MAPS : PUTRI_MAPS;
 
   return (
     <section id="contact" className="contact-section" aria-labelledby="contact-title">
@@ -193,17 +206,20 @@ export default function Contact() {
           <div className="location-grid" id="loc-panel" role="tabpanel" aria-labelledby={`loc-tab-${tab}`} key={tab}>
             {CAMPUSES.map((campus, i) => (
               <div className="location-item" style={{ "--i": i }} key={campus}>
-                {tab === "putra" && PUTRA_MAPS[campus] ? (
+                {maps[campus] ? (
                   <button
                     type="button"
                     className="location-map-button"
                     onClick={(event) => {
                       mapTriggerRef.current = event.currentTarget;
-                      setActiveMap(PUTRA_MAPS[campus]);
+                      setActiveMap(maps[campus]);
                     }}
-                    aria-label={`Perbesar denah ${PUTRA_MAPS[campus].alt.replace("Denah ", "")}`}
+                    aria-label={`Perbesar denah ${maps[campus].alt.replace("Denah ", "")}`}
                   >
-                    <img src={PUTRA_MAPS[campus].src} alt={PUTRA_MAPS[campus].alt} />
+                    <img
+                      src={maps[campus].src}
+                      alt={maps[campus].alt}
+                    />
                     <span>Perbesar denah</span>
                   </button>
                 ) : (
