@@ -11,8 +11,6 @@ import badmintonSmaSagalaherangPutraRulebook from "./assets/rulebooks/badminton-
 import badmintonSmpSagalaherangPutriRulebook from "./assets/rulebooks/badminton-smp-sagalaherang-putri.pdf";
 import boardArtSmaJalancagakPutraRulebook from "./assets/rulebooks/board-art-sma-jalancagak-putra.pdf";
 import businessPlanSmaJalancagak2PutraRulebook from "./assets/rulebooks/business-plan-sma-jalancagak-2-putra.pdf";
-import dayInMyLifeSmaWanarejaPutriRulebook from "./assets/rulebooks/day-in-my-life-sma-wanareja-putri.pdf";
-import lkbbtSmpSmaWanarejaPutraPutriRulebook from "./assets/rulebooks/lkbbt-smp-sma-wanareja-putra-putri.pdf";
 import esaiSmaJalancagakPutriRulebook from "./assets/rulebooks/esai-sma-jalancagak-putri.pdf";
 import futsalSmaJalancagakPutraRulebook from "./assets/rulebooks/futsal-sma-jalancagak-putra.pdf";
 import futsalSmpJalancagakPutraRulebook from "./assets/rulebooks/futsal-smp-jalancagak-putra.pdf";
@@ -38,7 +36,6 @@ import olimpiadeIpaSmaPutraPutriRulebook from "./assets/rulebooks/olimpiade-ipa-
 import olimpiadeMtkSmaJalancagakPutriRulebook from "./assets/rulebooks/olimpiade-mtk-sma-jalancagak-putri.pdf";
 import ldbiSmaJalancagakPutraRulebook from "./assets/rulebooks/ldbi-sma-jalancagak-putra.pdf";
 import panahanJalancagakPutraRulebook from "./assets/rulebooks/panahan-smp-sma-jalancagak-putra.pdf";
-import pembawaBeritaSmpSmaWanarejaPutriRulebook from "./assets/rulebooks/pembawa-berita-smp-sma-wanareja-putri.pdf";
 import fotografiSmaJalancagak2PutraRulebook from "./assets/rulebooks/fotografi-sma-jalancagak-2-putra.pdf";
 import posterDigitalSmaJalancagak2PutraRulebook from "./assets/rulebooks/poster-digital-sma-jalancagak-2-putra.pdf";
 import ratoehJaroeSmaJalancagakPutriRulebook from "./assets/rulebooks/ratoeh-jaroe-sma-jalancagak-putri.pdf";
@@ -47,7 +44,6 @@ import shortMoviesSmaJalancagak2PutraRulebook from "./assets/rulebooks/short-mov
 import soloVokalSmaJalancagakPutriRulebook from "./assets/rulebooks/solo-vokal-sma-jalancagak-putri.pdf";
 import soloVokalSmpJalancagakPutriRulebook from "./assets/rulebooks/solo-vokal-smp-jalancagak-putri.pdf";
 import speechSmpSmaSagalaherangPutraRulebook from "./assets/rulebooks/speech-smp-sma-sagalaherang-putra.pdf";
-import speechSmpSmaWanarejaPutriRulebook from "./assets/rulebooks/speech-smp-sma-wanareja-putri.pdf";
 import volleyballSmaSagalaherangPutraRulebook from "./assets/rulebooks/volleyball-sma-sagalaherang-putra.pdf";
 import mewarnaiTkPutraPutriRulebook from "./assets/rulebooks/mewarnai-tk-putra-putri.pdf";
 import mewarnaiSdPutraPutriRulebook from "./assets/rulebooks/mewarnai-sd-putra-putri.pdf";
@@ -143,7 +139,7 @@ export const COMPETITIONS = {
       c(W, "CCIQ", "https://forms.gle/ALgn6NbF3cLQeS26A", "https://drive.google.com/file/d/1Zzzfe4k0bumOAgKGonIwDx38LtAwX8ZH/view?usp=drive_link"),
       c(W, "MSQ", "https://forms.gle/8BpbYci7PUiCxU7G8", "https://drive.google.com/file/d/1Xz5elMLCtKRRxYyTRH29D4LMh1kpJoMA/view?usp=drive_link"),
       c(W, "Olimpiade IPA", "https://docs.google.com/forms/d/e/1FAIpQLSesqpkS43gkTxNLg8OKGMciEsdfJtiZ8UPXcyLAufVKSrcE4Q/closedform", "https://drive.google.com/file/d/1u6VZTBsovmkeM2HIBVZVCYyfVl7uTzJ6/view?usp=drive_link"),
-      c(W, "LKBBT", "https://forms.gle/AYArCKkY8TktJSPu6", lkbbtSmpSmaWanarejaPutraPutriRulebook),
+      c(W, "LKBBT", "https://forms.gle/AYArCKkY8TktJSPu6", "https://drive.google.com/file/d/1owqKhXkFu__RYiBUa7JBvT7xrPFag0j2/view?pli=1"),
     ],
     sma: [
       c(S, "MHQ", "https://docs.google.com/forms/d/e/1FAIpQLSexfQDsSmQrYNzgdVUNUepcIORAOz-PvtNlI-IPwx-F0DTTkA/viewform?usp=dialog", mhqSmpSmaSagalaherangPutraRulebook),
@@ -225,10 +221,10 @@ export const COMPETITIONS = {
       c(J, "Basket", "https://docs.google.com/forms/d/e/1FAIpQLSeS7VVnzTYt_DItBBg2FFmU-q-ZD5x9n0BYjs_zgqKKRIZiPQ/viewform?usp=dialog", "https://drive.google.com/file/d/1oXYiHZDjqsuczlzP0LKY-VtgFjJdoSBr/view?usp=sharing"),
       c(J, "LOBB", "https://forms.gle/CeQkj2rca9rEMGWM8", lobbSmaJalancagakPutraRulebook),
       c(J, "Ratoeh Jaroe", "https://docs.google.com/forms/d/e/1FAIpQLSfn1MWNmxmzufuOblSBh4q3Z-hySoWpYBvo7nXYfQpTwZQRfw/viewform?usp=dialog", "https://drive.google.com/file/d/15lbg07elkkYdaOT1RMOks8QGQvkUqkmo/view?usp=drive_link"),
-      c(W, "Speech", "https://forms.gle/ycncrMZqzwDoNV7VA", "https://drive.google.com/file/d/1Ea2HrlVaj4yg8bEev2bqnxAQ3ohzI9CD/view?usp=sharing"), 
+      c(W, "Speech", "https://forms.gle/ycncrMZqzwDoNV7VA", "https://drive.google.com/file/d/1Ea2HrlVaj4yg8bEev2bqnxAQ3ohzI9CD/view?usp=drive_link"), 
       c(W, "Pencak Silat", pencakSilatWhatsApp, pencakSilatWhatsApp),
-      c(W, "News Anchor", "https://forms.gle/QBqyDnzxJ3MU8m1t7", pembawaBeritaSmpSmaWanarejaPutriRulebook),
-      c(W, "LKBBT", "https://forms.gle/AYArCKkY8TktJSPu6", "https://drive.google.com/file/d/1owqKhXkFu__RYiBUa7JBvT7xrPFag0j2/view?usp=sharing"),
+      c(W, "News Anchor", "https://forms.gle/QBqyDnzxJ3MU8m1t7", "https://drive.google.com/file/d/1R6qWtSZFppRKctvi3vmwSL9SM7oKRwJy/view?usp=drive_link"),
+      c(W, "LKBBT", "https://forms.gle/AYArCKkY8TktJSPu6", "https://drive.google.com/file/d/1owqKhXkFu__RYiBUa7JBvT7xrPFag0j2/view?pli=1"),
       c(W, "CCIQ", "https://forms.gle/ALgn6NbF3cLQeS26A", "https://drive.google.com/file/d/1Zzzfe4k0bumOAgKGonIwDx38LtAwX8ZH/view?usp=drive_link"),
       c(W, "MSQ", "https://forms.gle/8BpbYci7PUiCxU7G8", "https://drive.google.com/file/d/1Xz5elMLCtKRRxYyTRH29D4LMh1kpJoMA/view?usp=drive_link"),
       c(W, "Tenis Meja", "https://forms.gle/ASiZTsMeF2J3ENBq7", "https://drive.google.com/file/d/166i06FYfxnAgY3QYY7trU-76GiB2rcLE/view?usp=drive_link"),
@@ -247,11 +243,11 @@ export const COMPETITIONS = {
       c(J, "Basket", "https://docs.google.com/forms/d/e/1FAIpQLScABSzE5TmEi-gjbe1NqXfF26NcKMZKHgA-MdPsCNCFkHx_ww/viewform?usp=dialog", "https://drive.google.com/file/d/1N9uhRyxiduPCKNgyUDJrnOdlyNex1fvs/view?usp=drive_link"),
       c(J, "LOBB", "https://docs.google.com/forms/d/e/1FAIpQLSfM8dgKjDixzZ4Cb8oiFeJAEsBAsPUcBoRpdYzYtNjfyDVUHA/viewform?usp=dialog", lobbSmaJalancagakPutraRulebook),
       c(J, "Ratoeh Jaroe", "https://docs.google.com/forms/d/e/1FAIpQLSc3ZdCgii58B87nykrJke6rPRxJeVL709rUdIRwzrwm0aIjbg/viewform?usp=dialog", "https://drive.google.com/file/d/1UL0cQMGHdVlb6bGUpRw3vStPmCvKXh9O/view?usp=drive_link"),
-      c(W, "Speech", "https://forms.gle/RpSfM92PUGXPHwZX8", "https://drive.google.com/file/d/1Ea2HrlVaj4yg8bEev2bqnxAQ3ohzI9CD/view?usp=sharing"), 
+      c(W, "Speech", "https://forms.gle/RpSfM92PUGXPHwZX8", "https://drive.google.com/file/d/1Ea2HrlVaj4yg8bEev2bqnxAQ3ohzI9CD/view?usp=drive_link"), 
       c(W, "Pencak Silat", pencakSilatWhatsApp, pencakSilatWhatsApp),
-      c(W, "Vlog (A Day In My Life)", "https://forms.gle/KJ82L7UAjz6Zyox36", "https://drive.google.com/file/d/1UucTeB7lStJpF5pu_0GRurJUGhfPdElp/view?usp=sharing"),
-      c(W, "Poster Digital", "https://forms.gle/9Q44WxBanfweGF4Z8", "https://drive.google.com/file/d/11--2eudPWmyHJM93_5Z_AhfMnQKSFTqG/view?usp=sharing"),
-      c(W, "News Anchor", "https://forms.gle/MTM5VQbjtzQbVdH57", pembawaBeritaSmpSmaWanarejaPutriRulebook),
+      c(W, "Vlog (A Day In My Life)", "https://forms.gle/KJ82L7UAjz6Zyox36", "https://drive.google.com/file/d/1UucTeB7lStJpF5pu_0GRurJUGhfPdElp/view?usp=drive_link"),
+      c(W, "Poster Digital", "https://forms.gle/9Q44WxBanfweGF4Z8", "https://drive.google.com/file/d/11--2eudPWmyHJM93_5Z_AhfMnQKSFTqG/view"),
+      c(W, "News Anchor", "https://forms.gle/MTM5VQbjtzQbVdH57", "https://drive.google.com/file/d/1R6qWtSZFppRKctvi3vmwSL9SM7oKRwJy/view?usp=drive_link"),
       c(W, "Tenis Meja", "https://forms.gle/ASiZTsMeF2J3ENBq7", "https://drive.google.com/file/d/166i06FYfxnAgY3QYY7trU-76GiB2rcLE/view?usp=drive_link"),
     ],
   },
