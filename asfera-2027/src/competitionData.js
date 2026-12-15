@@ -73,7 +73,7 @@ const W = "Wanareja";
 const S = "Sagalaherang";
 const pencakSilatWhatsApp = "https://wa.me/6285287914308";
 const sdIbbPramukaWhatsApp = "https://wa.me/6283862818334";
-const sdArtsWhatsApp = "https://wa.me/6289503828298";
+const sdArtsWhatsApp = "https://wa.me/6288985012099";
 const c = (campus, name, registration = "", rulebook = "") => ({ campus, name, registration, rulebook });
 
 export const COMPETITIONS = {

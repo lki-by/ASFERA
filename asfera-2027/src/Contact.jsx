@@ -71,7 +71,7 @@ const ADMINS = [
           { phone: "0857-8800-8123", label: "Administrasi Jalancagak Putri" },
           { phone: "0821-1608-4470", label: "Administrasi Wanareja Putri" },
           { phone: "0821-2117-2855", label: "Administrasi Sagalaherang Putri" },
-          { phone: "0895-0382-8298", label: "Administrasi Jalancagak 2 Putri" },
+          { phone: "0889-8501-2099", label: "Administrasi Jalancagak 2 Putri" },
         ],
       },
     ],
