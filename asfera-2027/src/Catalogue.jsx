@@ -504,7 +504,7 @@ function OrderModal({ items, onClose }) {
     const formData = new FormData(event.currentTarget);
     const message = [
       "Halo, saya ingin pre-order merchandise ASFERA.",
-      "",
+      "",l/
       "Pesanan:",
       ...items.map(({ product: item, quantity, size }) => (
         `- ${item.name} (${item.category}${size ? `, Ukuran ${size}` : ""}) x${quantity} — ${item.price} / pcs = ${formatPrice(parsePrice(item.price) * quantity)}`

@@ -180,6 +180,7 @@ export const COMPETITIONS = {
       c(S, "MHQ", "https://forms.gle/2mRKp2GqYKNezhut5", mhqSdPutriRulebook),
       c(S, "Mewarnai", "https://forms.gle/VQg8x8vxHc2dKDrh9", mewarnaiSdPutraPutriRulebook), 
       c(W, "Mewarnai", "", mewarnaiSdPutraPutriRulebook),
+      c(W, "Tenis Meja", "https://forms.gle/SnoTeVzxjVYCRyFd7", "https://drive.google.com/file/d/166i06FYfxnAgY3QYY7trU-76GiB2rcLE/view?usp=drive_link"),
       c(W, "Kaligrafi","https://docs.google.com/forms/d/e/1FAIpQLSfuIMZ9EgGUjxmOTogodH_XeorrJ3IQ_qIx1kHlaIFFAUNV6A/closedform","https://drive.google.com/file/d/11GuB24WANl-XJpF_Ej1WgZhs9BWLlCso/view"), 
       c(S, "Yel Yel Kreasi", "https://docs.google.com/forms/d/e/1FAIpQLSdoWO60xHgNQJvt5z30cqRqk8viGfPrOw0aLioo9oPoRkbdNA/closedform", yelYelKreasiSdPutraPutriRulebook), 
       c(S, "Bertutur Siroh", "https://forms.gle/QcwkALDiWc5AhH6Z6", storyOfSirohSdPutraPutriRulebook),
